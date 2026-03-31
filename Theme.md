@@ -51,3 +51,20 @@ The player should feel brief fear in darker spaces
 The player should feel clever when finding paths
 
 
+What Rooms does this area normally contain?
+* Main nave (central worship hall)
+* Side chapels
+* Altar area
+* Crypt / underground chambers
+* Stairways and towers
+* Storage
+* Bell tower 
+
+
+How does it connect to other spaces?
+* Main entrance leads into the nave
+* Side paths connect chapels and secondary rooms
+* Stairs and passages lead downward into flooded lower levels
+* Vertical movement connects upper and lower areas
+
+
