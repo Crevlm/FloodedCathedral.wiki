@@ -3,22 +3,30 @@ Theme Choice
 
 The first step was choosing a clear theme to guide the level.
 
-# I selected a flooded cathedral to combine:
-
+I selected a flooded cathedral to combine:
 * Gothic architecture
 * Water as a visual and spatial element
 * A sense of decay and abandonment
 
 # World Questions 
-**Where is this place?**
+
+* **Where is this place?**
 _A ruined cathedral on the edge of a dead settlement_
-**What happened here?**
+
+
+* **What happened here?**
 _Flooding broke into the lower levels_
-**What is happening now?**
+
+
+* **What is happening now?**
 _The structure is unstable and partially submerged_
-**What stands out?**
-_Water-filled spaces and damaged architecture_
-**Who controls it?**
+
+
+* **What stands out?**
+_Water-filled spaces naves, aqueducts and damaged architecture_
+
+
+* **Who controls it?**
 _Hostile forces in the lower sections_
 
 
