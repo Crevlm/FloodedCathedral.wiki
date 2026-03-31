@@ -1,6 +1,13 @@
 Theme — Flooded Cathedral
 Theme Choice
 
+
+![Church_of_Azathoth_-_Chapel](https://github.com/user-attachments/assets/4eb1bbbb-99bf-4c3b-b34e-b0c6da109d69)
+![images](https://github.com/user-attachments/assets/dfd0ac22-1490-47a0-9516-53f41dd5c622)
+![maxresdefault](https://github.com/user-attachments/assets/da20e9db-5c48-4e43-a7c4-89ba753bb6bf)
+![Untitled](https://github.com/user-attachments/assets/b5a9c208-7158-4c98-9846-16625805ad38)
+
+
 The first step was choosing a clear theme to guide the level.
 
 I selected a flooded cathedral to combine:
@@ -42,3 +49,5 @@ The player should feel like a hero entering a dangerous place
 The player should feel tense in tight or flooded areas
 The player should feel brief fear in darker spaces
 The player should feel clever when finding paths
+
+
