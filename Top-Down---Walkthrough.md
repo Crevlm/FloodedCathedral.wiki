@@ -2,6 +2,9 @@
 
 ## 1. Cathedral Exterior
 
+
+![Cathedral Exterior](https://github.com/user-attachments/assets/3d21fa80-87ac-4614-b832-0a9c72d47807)
+
 The level begins outside the flooded cathedral at the player spawn point, positioned at the base of a stone bridge leading toward the main entrance.
 
 ### Key Layout and Gameplay Elements
@@ -45,6 +48,9 @@ The level begins outside the flooded cathedral at the player spawn point, positi
 ---
 
 ## 2. Nave
+
+![Nave](https://github.com/user-attachments/assets/12dfa66d-9b0d-4201-8abf-2df228afb7d9)
+
 
 The player enters the nave either through the **broken wall** or via the **aqueduct**, which deposits them in the **top-right section** of the room.
 
