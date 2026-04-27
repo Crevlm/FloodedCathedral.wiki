@@ -1,12 +1,12 @@
-# Playtesting 2 – Iteration Changes
+# Playtesting 2
 
 ## Overview
 
-Following feedback from the first playtest, several changes were implemented to address issues with early difficulty, progression clarity, encounter design, and resource balance. This iteration focuses on improving onboarding, tightening gameplay flow, and expanding the level to include a complete progression path and final encounter.
+This iteration focused on addressing key issues identified during the first playtest, including early difficulty spikes, unclear progression, encounter balance, and incomplete level flow. The map was expanded to include a full progression path, additional encounters, and a final objective.
 
 ---
 
-## Key Changes
+## Iteration Changes
 
 ### Early Game Adjustments
 
@@ -50,20 +50,69 @@ Following feedback from the first playtest, several changes were implemented to 
 ### Environment & Visual Design
 
 - Designed the crypt space with open and closed coffins to reinforce theme and atmosphere  
+- Added an aqueduct area to expand environmental variety  
 
 ---
 
 ### End Condition
 
 - Added a teleporter at the end of the level  
-- Teleporter is locked until the boss is defeated, ensuring proper level completion flow  
+- Teleporter remains locked until the boss is defeated, ensuring proper level completion flow  
 
 ---
 
-## Goals for Playtest 2
+## Playtesting 2 – Feedback
 
-- Evaluate whether early game difficulty is now appropriately balanced  
-- Test clarity of progression and player guidance  
-- Assess whether encounter design feels fair and intentional  
-- Validate improvements to resource distribution  
-- Observe player behavior in new areas (mini-boss room, crypt, boss fight)
+### Level Flow & Geometry
+
+- Platforming in the silver key room felt unnecessary and disruptive  
+- Recommendation to replace platforming with a ramp or ledge-based layout  
+- Pathways throughout the map were clear and easy to follow  
+- Aqueduct area was identified as a strong environmental addition  
+
+---
+
+### Combat Space
+
+- Ceiling height in the silver key room is too low during combat  
+- Limited vertical space restricts player movement and reduces encounter quality  
+
+---
+
+### Resource Balance
+
+- Too much high-tier ammo available  
+- Recommendation to reduce high-powered weapons/ammo while keeping shells for baseline combat  
+
+---
+
+## Planned Changes (Post-Playtest 2)
+
+### Layout Adjustments
+
+- Remove platforming elements in the silver key room  
+- Replace with ramp/ledge-based traversal to improve flow and consistency  
+- Raise the ceiling height in the silver key room to support combat movement  
+
+---
+
+### Resource Tuning
+
+- Reduce high-tier ammo (e.g., rockets) to prevent overpowering the player  
+- Maintain shell distribution for consistent combat pacing  
+
+---
+
+## Observations
+
+- Core navigation and level readability are working well  
+- Environmental design elements (aqueduct, crypt) are strengthening player experience  
+- Remaining issues are focused on **combat space design** and **resource balance**, rather than overall structure  
+
+---
+
+## Next Iteration Focus
+
+- Improve combat readability through better spatial design  
+- Refine resource distribution to align with encounter difficulty  
+- Preserve strong environmental elements while tightening gameplay flow  
