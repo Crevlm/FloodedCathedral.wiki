@@ -26,14 +26,11 @@ This playtest evaluated player experience across navigation, encounter design, p
 
 <img src="https://github.com/user-attachments/assets/2160a43c-1474-4d26-b250-1cc722beca59" 
      width="400" 
-     align="left" 
-     style="margin-right: 20px; margin-bottom: 10px;" />
+     style="display: block; margin-bottom: 12px;" />
 
-- **Weapons / Ammo:** Inconsistent (reported as both too much and not enough)
-- **Health / Armor:** Generally appropriate
-- **Pickup Placement:** Mixed effectiveness in guiding players
-
-<div style="clear: both;"></div>
+- **Weapons / Ammo:** Inconsistent (reported as both too much and not enough)  
+- **Health / Armor:** Generally appropriate  
+- **Pickup Placement:** Mixed effectiveness in guiding players  
 
 ---
 
