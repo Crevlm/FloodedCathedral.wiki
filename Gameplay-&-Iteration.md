@@ -10,7 +10,7 @@ This phase emphasizes **interactive elements**, including enemies, triggers, doo
 
 ## Video Walkthrough
 
-[![Watch the Gameplay Walkthrough](INSERT_THUMBNAIL_IMAGE_LINK_HERE)](INSERT_YOUTUBE_LINK_HERE)
+[[![Watch the Gameplay Walkthrough](https://youtu.be/MbORbNk62Jk)
 
 *This walkthrough highlights all gameplay additions and revisions, with a focus on iteration based on playtest feedback and design decisions informed by difficulty and progression principles.*
 
