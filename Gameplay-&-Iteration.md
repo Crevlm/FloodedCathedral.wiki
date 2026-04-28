@@ -37,7 +37,7 @@ Changes:
 - Added a message to the button indicating it opens the left door  
 - Ensured the silver key door now leads to a valid, completed area  
 
-<img width="2880" height="1800" alt="Cathedral-v2_2026-04-27_20-02-00" src="https://github.com/user-attachments/assets/121db854-e2fa-45f7-bfb0-df392b8fea0d" />
+<img src="https://github.com/user-attachments/assets/121db854-e2fa-45f7-bfb0-df392b8fea0d" width="85%">
 
 
 This directly addresses the “Door Problem” by:
@@ -152,15 +152,14 @@ Encounters were either too difficult or easily bypassed.
 ## Screenshots
 
 ### Silver Key Room Adjustments
-<img width="2880" height="1800" alt="Cathedral-v2_2026-04-27_20-02-43" src="https://github.com/user-attachments/assets/50410e64-26fc-4c64-92da-2fe50704aac6" />
-
+<img src="https://github.com/user-attachments/assets/50410e64-26fc-4c64-92da-2fe50704aac6" width="85%">
 
 *The key cage was extended to prevent players from grabbing the key prematurely. Enemy placement and surrounding geometry were also adjusted to improve encounter flow.*
 
 ---
 
 ### Crypt Encounter
-<img width="2880" height="1800" alt="Cathedral-v2_2026-04-27_20-03-04" src="https://github.com/user-attachments/assets/7d26e976-c2c6-47c7-8c24-7dfda9571863" />
+<img src="https://github.com/user-attachments/assets/7d26e976-c2c6-47c7-8c24-7dfda9571863" width="85%">
 
 *The crypt introduces a new combat space with a zombie encounter and a rocket launcher. This area escalates difficulty and leads into the final boss fight.*
 
